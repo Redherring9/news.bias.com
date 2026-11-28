@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:01:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:02:50 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GPS and vibration system: students create cane that helps visually impaired people avoid obstacles</title>
+      <link>https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/estudantes-de-paulinia-criam-bengala-com-gps-que-vibra-e-ajuda-deficientes-visuais-a-desviar-de-obstaculos.ghtml</link>
+      <guid isPermaLink="false">https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/estudantes-de-paulinia-criam-bengala-com-gps-que-vibra-e-ajuda-deficientes-visuais-a-desviar-de-obstaculos.ghtml</guid>
+      <pubDate>Sat, 28 Nov 2026 18:02:49 GMT</pubDate>
+      <description>High school students at a public school in Paulínia, Brazil, have developed a GPS-enabled cane that vibrates to alert users about obstacles and provide directional guidance. The device, which pairs with a smartphone app, was designed to help people with visual impairments and deaf-blindness navigate more independently. What makes this project particularly meaningful is that one of its creators, student Haruã Gonçalves, is himself deaf-blind and helped develop and test the prototype. "I felt much more security in my life after I started using the cane," he shared. The device uses a microprocessor and motor connected to Google Maps to calculate routes, while a distance sensor triggers vibrations when obstacles appear nearby.
+
+The invention was among the winners of the "Science for All" award, which recognizes research by students and teachers in public schools. At another technical school in nearby Campinas, students created equally innovative assistive technologies: a 3D-printed robotic arm orthosis that helps people with limited mobility feed themselves independently, tested with an elderly woman experiencing muscular atrophy, and an experimental self-service health station that measures blood pressure, heart rate, body temperature, and blood sugar levels to streamline patient triage in hospitals.
+
+This story quietly demonstrates how curiosity and empathy can drive meaningful innovation at any age. These young inventors are challenging the assumption that science happens only in universities, showing instead that some of the most practical solutions emerge when students design for real people facing real challenges in their own communities.</description>
+      <source url="https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/estudantes-de-paulinia-criam-bengala-com-gps-que-vibra-e-ajuda-deficientes-visuais-a-desviar-de-obstaculos.ghtml">G1 Globo</source>
+    </item>
     <item>
       <title>UFRN project brings girls from public schools closer to space sciences</title>
       <link>https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/11/28/projeto-da-ufrn-aproxima-meninas-de-escolas-publicas-das-ciencias-espaciais.ghtml</link>
@@ -594,18 +606,6 @@ What makes the Kewiña special is its ability to create microclimates that susta
 
 This story matters because it shows how reversing environmental damage requires patience, local knowledge, and a willingness to correct past mistakes. The Kewiña grows slowly, and the project's long-term impact remains uncertain, but communities are already noticing subtle shifts in their climate — quiet signs that careful stewardship can begin to heal a landscape once thought lost.</description>
       <source url="https://news.mongabay.com/2026/11/in-the-bolivian-andes-indigenous-women-plant-native-trees-to-restore-water-sources/">Mongabay</source>
-    </item>
-    <item>
-      <title>From solving to ‘digesting’: How mathematicians can adapt to the dramatic changes AI has brought to their field</title>
-      <link>https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539</link>
-      <guid isPermaLink="false">https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539</guid>
-      <pubDate>Tue, 24 Nov 2026 14:03:16 GMT</pubDate>
-      <description>Mathematics is grappling with a profound shift following recent breakthroughs in artificial intelligence. In late 2026, a mathematician working with the AI model Claude claimed to have solved the generalized Riemann hypothesis, one of math's most famous unsolved problems—though the proof spans roughly 250,000 pages. Around the same time, OpenAI released hundreds of AI-generated mathematics papers, some containing work impressive enough to merit a Fields Medal, the field's highest honor.
-
-This development has sparked an identity crisis within mathematics. For over a century, the discipline has prized solutions and proofs above all else. But as one mathematician with 45 years of experience argues, the true heart of mathematics isn't just solving problems—it's understanding why solutions work and extending that knowledge to new contexts. The concern is that if AI can generate proofs but not genuine understanding, something essential may be lost. The article illustrates this through the example of compressed sensing, the mathematics behind modern MRI technology. This breakthrough required deep cross-disciplinary understanding and the ability to ask the right questions—capabilities current AI may lack when working independently.
-
-This story matters beyond academia because mathematics underpins much of modern technology, from medical imaging to countless other applications that shape daily life. As mathematicians reconsider what problems to give doctoral students and how to value different types of work, they're wrestling with timeless questions about what makes knowledge meaningful. It's a reminder that even in fields built on logic and proof, the human elements of curiosity, understanding, and knowing which questions to ask remain quietly irreplaceable.</description>
-      <source url="https://theconversation.com/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-295539">The Conversation</source>
     </item>
   </channel>
 </rss>
