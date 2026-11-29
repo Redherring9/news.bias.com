@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:05:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:01:34 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>‘Historic moment’ as Europe to decide on continent’s first human space programme</title>
+      <link>https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa</link>
+      <guid isPermaLink="false">https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa</guid>
+      <pubDate>Sun, 29 Nov 2026 08:01:33 GMT</pubDate>
+      <description>Europe stands at the threshold of a potentially transformative decision in its space ambitions. On December 15, ministers will gather in Rome to vote on launching the continent's first independent human spaceflight program—a €10 billion initiative that would build a European space shuttle and supporting infrastructure, likely in French Guiana. If approved, it would mark what the European Space Agency's director general calls "a historic moment for Europe."
+
+The push for autonomy stems from several converging concerns. The commercialization of space by figures like Elon Musk, uncertainty about future U.S. policy toward international partners, and Russia's troubling military space activities have exposed Europe's vulnerabilities. Currently, Europe depends entirely on NASA and previously Russian launch capabilities to send its astronauts to space. This reliance not only carries geopolitical risk but also channels European taxpayer money into foreign companies rather than building domestic capacity. Europe abandoned its last attempt at independent human spaceflight in 1992 when the Hermes space plane project collapsed amid rising costs.
+
+Beyond national pride, the program promises substantial practical benefits. Space exploration has historically delivered innovations that touch everyday life—from memory foam to camera phones to medical imaging devices. By developing its own capabilities, Europe aims to join China, Russia, and the United States as a sovereign space power, strengthening its industrial base and ensuring access to what officials describe as critical future infrastructure. The decision represents not just a technological leap, but a statement about Europe's role in an increasingly contested domain where control may mean the difference between dependence and self-determination.</description>
+      <source url="https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa">The Guardian</source>
+    </item>
     <item>
       <title>Project seeks to keep alive Hunsrik, dialect that shares official language status with Portuguese in town of 6,000 inhabitants in Rio Grande do Sul</title>
       <link>https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/29/projeto-hunsrik-dialeto-portugues-lingua-oficial-cidade-rs.ghtml</link>
@@ -594,18 +606,6 @@ While white deer appear in Celtic mythology as messengers from the "Otherworld" 
 
 This quiet encounter offers something both ordinary and enchanted: a chance to witness living history in the form of grazing does, playful yearlings, and honey-colored fawns blinking through blonde lashes. It's a reminder that conservation can preserve not just species, but centuries-old stories written in fur and antler—a glimpse of legend made flesh, quietly thriving behind a fence high enough to contain a deer's leap.</description>
       <source url="https://www.theguardian.com/environment/2026/nov/25/country-diary-stalked-by-a-herd-of-ghostly-white-deer">The Guardian</source>
-    </item>
-    <item>
-      <title>Dolphins live longer if they forge lasting friendships, research finds</title>
-      <link>https://www.abc.net.au/news/2026-11-25/queensland-dolphin-friendships-new-research/107421030</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-11-25/queensland-dolphin-friendships-new-research/107421030</guid>
-      <pubDate>Wed, 25 Nov 2026 04:02:00 GMT</pubDate>
-      <description>A four-decade study of wild bottlenose dolphins in Western Australia has revealed something remarkably human: those who maintain consistent friendships tend to live longer. Researchers from the University of Queensland analyzed over 65,000 observations of roughly 400 Indo-Pacific bottlenose dolphins in Shark Bay, tracking individual animals—some now in their fifties—by the unique notches and scars on their dorsal fins.
-
-The dolphins displayed distinct personalities, much like people. Picollo, a popular female in her mid-thirties, is rarely seen without a group of six to ten companions. Meanwhile, Ibex prefers solitude, spending most of her time foraging with just her calf or older offspring. The research found no single ideal group size, but dolphins who consistently chose similar-sized social circles demonstrated greater "social competence" and enjoyed longer lives. Young dolphins experiment with various group sizes—not unlike humans navigating college social life—before settling into more stable patterns as they age.
-
-This study stands out not just for its findings, but for the extraordinary patience required to produce them. Identifying individual dolphins daily throughout each field season created a dataset of rare depth and continuity. As marine environments face mounting pressures from climate change, such long-term observations become invaluable for understanding how social creatures adapt and thrive. The research offers a quiet reminder that the qualities we value in human relationships—consistency, loyalty, and finding one's social comfort zone—may be more universal than we realize, extending even to the intelligent mammals navigating Australia's coastal waters.</description>
-      <source url="https://www.abc.net.au/news/2026-11-25/queensland-dolphin-friendships-new-research/107421030">ABC Australia</source>
     </item>
   </channel>
 </rss>
