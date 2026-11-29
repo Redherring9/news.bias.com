@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:03:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:01:18 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>South Korean rocket has successful test flight in Alcântara after two failed missions</title>
+      <link>https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml</link>
+      <guid isPermaLink="false">https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml</guid>
+      <pubDate>Sun, 29 Nov 2026 22:01:16 GMT</pubDate>
+      <description>A South Korean aerospace company has achieved a successful rocket test in Brazil after previous setbacks, marking a quiet milestone in international space collaboration. Innospace's suborbital rocket SEBIT#2 lifted off from the Alcântara Launch Center on the coast of Maranhão on a Sunday afternoon, completing all planned mission objectives and demonstrating improved propulsion and flight control systems.
+
+The rocket reached a maximum altitude of 28.6 kilometers, traveled 90.7 kilometers horizontally, and operated its engine for just over a minute without any anomalies. Unlike orbital launches designed to place satellites in space, this suborbital flight serves as a testing ground for new technologies and data collection. The 8.7-meter vehicle uses a hybrid propulsion system combining solid fuel with liquid oxidizer, generating four tons of thrust. Engineers made key modifications after an earlier August test, including increased engine power and refined trajectory control.
+
+This launch is part of a commercial partnership facilitated by Brazil's newly created state aerospace company and represents the latest chapter in Innospace's work at Alcântara, which began with a successful test in March 2023. The story offers a window into the patient, incremental work of aerospace development—where success is measured not in dramatic headlines but in seconds of stable engine burn and kilometers of controlled flight. It's a reminder that the path to space is paved with careful iteration, international cooperation, and the willingness to try again after failure.</description>
+      <source url="https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml">G1 Globo</source>
+    </item>
     <item>
       <title>Restaurant on São Paulo coast serves fish caught by owner on surfboard; meet the place</title>
       <link>https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/11/29/restaurante-no-litoral-de-sp-serve-peixes-pescados-pelo-dono-com-prancha-de-surfe-conheca.ghtml</link>
@@ -594,18 +606,6 @@ Mhatre was traveling with an Isha Foundation pilgrimage group when the floods st
 
 As Nepal has shifted from active search-and-rescue to recovery efforts, families on both sides of the disaster continue waiting for answers. This story matters because it places a human face on an overwhelming tragedy, reminding us that behind every missing person statistic is someone who laughed, celebrated milestones, and was deeply loved. In honoring Mhatre's warmth and generosity, her community offers a quiet testament to the connections that transcend borders and the enduring hope that sustains us through uncertainty.</description>
       <source url="https://www.rnz.co.nz/news/indonz-featured/2777521/not-just-a-name-on-a-list-remembering-missing-kiwi-in-nepal-shweta-mhatre">Radio New Zealand</source>
-    </item>
-    <item>
-      <title>Canadian astronaut welcomes baby girl  from space station</title>
-      <link>https://www.bbc.co.uk/news/articles/ckx283y8wwwgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckx283y8wwwgo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Wed, 25 Nov 2026 16:01:59 GMT</pubDate>
-      <description>Canadian astronaut Joshua Kutryk has become a father for the third time while orbiting Earth aboard the International Space Station. His wife, Heather, welcomed their daughter while Joshua continues a six-month mission that began in October, making him only the fourth astronaut in history to miss a child's birth while in space. The couple, who also have two children aged five and seven, shared that despite the physical distance, they feel deeply connected as they welcome their "new little star."
-
-Kutryk, a former fighter pilot and Royal Canadian Air Force colonel, is on his first spaceflight as part of NASA's SpaceX Crew-13 mission. He and his three crewmates—two American astronauts and one Russian—are conducting scientific experiments and testing new technologies. Before launch, Heather told reporters that while the pregnancy wasn't exactly planned, the family had been preparing for years for this mission and felt well-supported by both the Canadian Space Agency and NASA. She described feeling confident about managing the six months apart with help from their community.
-
-This story offers a window into the deeply human side of space exploration—the sacrifices families make and the support systems that sustain them. The Kutryks hope their experience shows their children that big dreams are worth pursuing and that extraordinary achievements are possible with determination and community backing. It's a gentle reminder that even our most ambitious technological ventures remain grounded in the timeless rhythms of family life, and that sometimes the most remarkable journeys happen simultaneously on Earth and in orbit.</description>
-      <source url="https://www.bbc.co.uk/news/articles/ckx283y8wwwgo?at_medium=RSS&amp;at_campaign=rss">BBC Future</source>
     </item>
   </channel>
 </rss>
