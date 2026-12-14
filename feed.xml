@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:01:19 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why a badly served cup of tea transformed statistics and paved the way for data science</title>
+      <link>https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Mon, 14 Dec 2026 02:01:17 GMT</pubDate>
+      <description>A disagreement over a cup of tea in the early 1920s turns out to be one of the more charming origin stories in modern science. At Rothamsted Research, a renowned agricultural research centre in England, the mathematician and biologist Ronald A. Fisher offered tea to the algae specialist Muriel Bristol. She politely declined, explaining that she preferred the taste when milk was poured in first. Fisher dismissed the idea as nonsense, but Bristol insisted she could tell the difference. Her future husband, the chemist William Roach, suggested a simple solution: put her to the test.
+
+The article places this playful challenge in a larger setting. Rothamsted's afternoon tea tradition dated back to 1906, when Winifred Brenchley became the first woman on the scientific staff and colleagues were unsure what to do with her. They settled on a daily tea tray. Meanwhile, science itself was changing. The Newtonian picture of a clockwork universe, in which errors were only temporary ignorance, was struggling to cope with fields like agriculture, biology and medicine. There, climate, soil, genetics and chance all interact. At Rothamsted, identical treatments on nearly identical plots of land gave different crop yields year after year, and researchers had no standard way to design experiments or interpret the noise.
+
+The tea-tasting challenge helped begin to chart a path through that uncertainty, and it is credited with shaping the statistical thinking behind everything from vaccine approval to artificial intelligence algorithms. It is worth a reader's time because it shows how a small, good-humoured moment between curious colleagues can reshape how we learn about the world, and because it quietly reminds us that messy, unpredictable data can be understood rather than simply feared.</description>
+      <source url="https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
+    </item>
     <item>
       <title>From ecotourism to 'egotourism': the 'perfect storm' that brought Mexico's paradise of Tulum to collapse</title>
       <link>https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_medium=RSS&amp;at_campaign=rss</link>
