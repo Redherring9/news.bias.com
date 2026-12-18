@@ -5,8 +5,22 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:01:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:03:25 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Māori students from across Aotearoa compete at Wiki Hākinakina</title>
+      <link>https://www.rnz.co.nz/news/te-manu-korihi/3269270/maori-students-from-across-aotearoa-compete-at-wiki-hakinakina</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/te-manu-korihi/3269270/maori-students-from-across-aotearoa-compete-at-wiki-hakinakina</guid>
+      <pubDate>Fri, 18 Dec 2026 16:03:22 GMT</pubDate>
+      <description>Around 1,600 students from Kura Kaupapa Māori schools across Aotearoa New Zealand gathered in Heretaunga Hastings this week for the 2026 Wiki Hākinakina, hosted by Ngāti Kāhungunu. It is a week of sport and togetherness with te reo Māori at its heart, and organisers say it is one of the largest editions yet, which is part of what drew our attention.
+
+According to organiser Ihaia Rollo, the event has three aims: promoting sport and fitness, offering one of the few spaces where Kura Kaupapa can come together, and building friendships between students from different schools. This year's games included Ki-o-Rahi, touch rugby, netball, basketball and nakawhiti, a crossfit-style format. Each host region is encouraged to give the week its own local flavour. Because competitiveness has grown stronger over the years, the Hastings organisers chose to present the sports in a way that leaned toward enjoyment and entertainment as well as winning. Rollo also credited whānau, schools, parents and teachers for paving the way and lifting the event each year.
+
+The week reached beyond the playing field. A highlight was Te Tohi Raukura, a ceremony held in the Tūtaekurī River for Year 13 students, marking their final event as students of Kura Kaupapa Māori before they step into the wider world as Raukura. Rollo said some of the young people were moved to tears, and he praised the poi performances from Te Kāhui Maunga, which he said felt like the beat of a heart.
+
+This story is worth a few quiet minutes because it shows how sport can carry language, belonging and a gentle rite of passage all at once, with a river ceremony sending graduating students on their way.</description>
+      <source url="https://www.rnz.co.nz/news/te-manu-korihi/3269270/maori-students-from-across-aotearoa-compete-at-wiki-hakinakina">Radio New Zealand</source>
+    </item>
     <item>
       <title>A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals</title>
       <link>https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/</link>
@@ -616,18 +630,6 @@ In the interview, Lago describes what he sees as the three main "thieves" of our
 
 This episode is worth a listener's time because it reframes an everyday feeling, that there are never enough hours, as a shared question with a long history, inviting us to consider what a good life might include beyond work.</description>
       <source url="https://g1.globo.com/podcast/o-assunto/noticia/2026/12/14/quem-e-o-dono-do-nosso-tempo-o-assunto-1865.ghtml">G1 Globo</source>
-    </item>
-    <item>
-      <title>Why a badly served cup of tea transformed statistics and paved the way for data science</title>
-      <link>https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Mon, 14 Dec 2026 02:01:17 GMT</pubDate>
-      <description>A disagreement over a cup of tea in the early 1920s turns out to be one of the more charming origin stories in modern science. At Rothamsted Research, a renowned agricultural research centre in England, the mathematician and biologist Ronald A. Fisher offered tea to the algae specialist Muriel Bristol. She politely declined, explaining that she preferred the taste when milk was poured in first. Fisher dismissed the idea as nonsense, but Bristol insisted she could tell the difference. Her future husband, the chemist William Roach, suggested a simple solution: put her to the test.
-
-The article places this playful challenge in a larger setting. Rothamsted's afternoon tea tradition dated back to 1906, when Winifred Brenchley became the first woman on the scientific staff and colleagues were unsure what to do with her. They settled on a daily tea tray. Meanwhile, science itself was changing. The Newtonian picture of a clockwork universe, in which errors were only temporary ignorance, was struggling to cope with fields like agriculture, biology and medicine. There, climate, soil, genetics and chance all interact. At Rothamsted, identical treatments on nearly identical plots of land gave different crop yields year after year, and researchers had no standard way to design experiments or interpret the noise.
-
-The tea-tasting challenge helped begin to chart a path through that uncertainty, and it is credited with shaping the statistical thinking behind everything from vaccine approval to artificial intelligence algorithms. It is worth a reader's time because it shows how a small, good-humoured moment between curious colleagues can reshape how we learn about the world, and because it quietly reminds us that messy, unpredictable data can be understood rather than simply feared.</description>
-      <source url="https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
     </item>
   </channel>
 </rss>
