@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:01:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:02:28 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What is the AI singularity, and how will we know when machines surpass humans?</title>
+      <link>https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sat, 19 Dec 2026 18:02:26 GMT</pubDate>
+      <description>A BBC News Mundo explainer asks a question that once belonged to science fiction and is now a regular topic among AI company leaders: what is the "technological singularity," and how would we know if we had reached it? For now, most AI experts still consider humanity as a whole more intelligent than the technology it has built. The open question is for how long, and that is what drew our attention to the piece.
+
+The article traces the idea back further than many readers might expect. In 1958, the Polish mathematician Stanislaw Ulam described a coming "singularity" as technological progress sped up, and in 1993 writer and scientist Vernor Vinge predicted the end of the "human era" once we could build an intelligence greater than our own. The word itself comes from mathematics and astronomy, where it describes the point of infinite density at the center of a black hole. Futurist Ray Kurzweil used it as a metaphor: just as we cannot see past a black hole's event horizon, we cannot predict what the world will look like after such a threshold. The piece also walks through a simple example of how it might unfold. If an AI model takes on more of the work of building its own successor, each new version arrives faster than the last, so a two-year project might shrink to one year, then months, then weeks. Carried to its end, this becomes "recursive self-improvement," which mathematician Irving John Good called an "intelligence explosion" in 1965. The article notes that figures such as Demis Hassabis and Sam Altman believe we are close, while Anthropic's Jack Clark has said the process has already begun.
+
+The story is worth reading because it takes a heated, often confusing debate and gives it a clear history and plain language. It shows how a metaphor borrowed from physics has shaped the way people think about the future of technology, and it leaves readers with the right questions to ask.</description>
+      <source url="https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
+    </item>
     <item>
       <title>Indigenous Ufopa student defends thesis on andiroba soap inside community in the Tapajós National Forest</title>
       <link>https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/19/estudante-indigena-da-ufopa-defende-tcc-sobre-sabonete-de-andiroba-dentro-de-comunidade-na-flona-do-tapajos.ghtml</link>
@@ -614,18 +626,6 @@ Barclay-Kerr helps manage a fleet of waka and passes his expertise to new naviga
 
 He also describes a shift in public attitudes. Where people once feared that voyagers were risking their lives, they now tend to ask how long a journey will take rather than whether it is safe. Barclay-Kerr sees potential for waka to support diplomacy across the Pacific, since they are a cultural icon shared by all its peoples. This story is worth a read for its gentle picture of a tradition moving from careful recovery to confident daily practice, and for the simple idea that a canoe can bring people together.</description>
       <source url="https://www.rnz.co.nz/news/te-manu-korihi/3223650/the-waka-is-the-great-connector-hoturoa-barclay-kerr">Radio New Zealand</source>
-    </item>
-    <item>
-      <title>After a wedding in a garden he created himself, a sanitation worker reveals how he turns trash into art in Manaus: 'Everything is good for something'</title>
-      <link>https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml</link>
-      <guid isPermaLink="false">https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml</guid>
-      <pubDate>Tue, 15 Dec 2026 04:03:24 GMT</pubDate>
-      <description>In Manaus, Brazil, a 60-year-old sanitation worker named Edinho Mendes has found a way to turn discarded materials into gardens, vegetable plots and gathering places. With no formal training in landscaping, he taught himself the craft over the years. Most of his projects take shape at the headquarters of the city's urban cleaning department, where he has worked for 21 years. His story drew attention recently when he chose to marry his partner of 42 years, Neide, in the garden he designed himself.
-
-The setting is the Lago Edinho Silva, a space that was once a bare, degraded hollow with no shade and only small mango trees. Today it holds trees, flowers, fruit-bearing plants and a lake where turtles and ducks live, along with a small artificial beach inspired by Praia do Tupé, near Manaus. Edinho and fellow sanitation workers transformed the site in about a week. He says he often sketches his ideas on the ground with a stick the moment he sees a place, imagining what could grow there and which materials might be reused. The most time-consuming part was building the iron railing for the walkway leading to a gazebo, made from metal pieces collected around the city, then shaped and welded together. Reusing materials is a thread that runs through nearly all of his work.
-
-The couple met in 1983 as students and have four children. Edinho recalls years of watching weddings on television and in films without imagining one of his own, let alone in a place he had built. He says he wept when he saw the tables set up, and again when Neide called him in tears after seeing her wedding dress. The ceremony took place on a Saturday and meant a great deal to him. It is a gentle reminder that creativity and care can grow from unexpected places, and that something once considered discarded can become a place of real joy.</description>
-      <source url="https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml">G1 Globo</source>
     </item>
   </channel>
 </rss>
