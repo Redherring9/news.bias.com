@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:01:33 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>'You become addicted': Dr Riley Elliott on following the journey's of NZ's great white sharks</title>
+      <link>https://www.rnz.co.nz/news/environment/3273219/you-become-addicted-dr-riley-elliott-on-following-the-journey-s-of-nz-s-great-white-sharks</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/environment/3273219/you-become-addicted-dr-riley-elliott-on-following-the-journey-s-of-nz-s-great-white-sharks</guid>
+      <pubDate>Sat, 19 Dec 2026 02:01:31 GMT</pubDate>
+      <description>Dr Riley Elliott, a New Zealand shark scientist often known as the "shark man", has found a way to bring the public along on the journeys of the country's great white sharks. With little funding available to study this endangered and protected species in Aotearoa, he created the Great White app, which lets sponsors name a tagged shark and follow its movements on a live map. The idea grew from his earlier work with sponsored tags on blue sharks, and from a wish to understand why young great whites were appearing in busy holiday spots such as Tauranga Harbour.
+
+Over three years, 33 sharks have been tagged, and their travels have been remarkable. Some have ventured to New Caledonia, the Great Barrier Reef, Fiji and Tonga. One named Nicole is currently crossing between New Zealand and Australia, while another, Bubbles, spends winters at a small atoll and summers near Stewart Island. A colour-coded system shows whether each tag is active, quiet or has come off. Elliott notes that younger sharks tend to surface more often, perhaps out of curiosity, so their tags ping more regularly, while a large mature female he tagged has stayed deep, feeding out of sight. He describes following them as "frustratingly fascinating", and admits it becomes addictive. A University of Auckland PhD student is now analysing the data, which adds to a small body of research, since the last major tagging effort by NIWA and DOC was in 2010.
+
+Beneath the fun of the app lies a quiet conservation message. Elliott says the population shared between eastern Australia and New Zealand may number only 2,000 to 5,000, with perhaps 170 actively mating adults, and that accidental by-catch and bottom trawling remain concerns. His aim is to give these animals a voice and the attention he feels they deserve. It is a thoughtful example of how curiosity, citizen involvement and science can come together to help us notice a creature that mostly travels out of view.</description>
+      <source url="https://www.rnz.co.nz/news/environment/3273219/you-become-addicted-dr-riley-elliott-on-following-the-journey-s-of-nz-s-great-white-sharks">Radio New Zealand</source>
+    </item>
     <item>
       <title>VIDEO: Doctor hands diploma to his mother, who graduated in medicine at age 61 in Acre</title>
       <link>https://g1.globo.com/ac/acre/noticia/2026/12/18/video-medico-entrega-diploma-para-mae-que-formou-em-medicina-aos-61-anos-no-acre.ghtml</link>
@@ -618,18 +630,6 @@ For Edinho, the setting made the day especially meaningful. He remembered knowin
 
 This story is worth a few quiet minutes because it shows how discarded materials and steady, patient work can turn an overlooked corner into a place where people choose to celebrate the biggest moments of their lives.</description>
       <source url="https://g1.globo.com/am/amazonas/noticia/2026/12/14/de-area-degradada-a-jardim-veja-antes-e-depois-do-espaco-criado-por-gari-em-area-degradada-onde-ele-se-casou-em-manaus.ghtml">G1 Globo</source>
-    </item>
-    <item>
-      <title>My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to</title>
-      <link>https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581</link>
-      <guid isPermaLink="false">https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581</guid>
-      <pubDate>Mon, 14 Dec 2026 14:03:20 GMT</pubDate>
-      <description>When a smoke alarm announced through its own speaker that it was about to expire, a digital equity researcher found himself wondering how a safety device could go off like a carton of milk. The alarm, a Google Nest Protect, has a carbon monoxide sensor that wears out, and certification standards require the whole unit to be replaced ten years after manufacture. The suggested replacement costs about US$120. It's a small domestic puzzle that opens onto a much bigger question about how everyday things are designed.
-
-Curious, the author took the alarm apart and found two circuit boards, a speaker, a smoke chamber and a sturdy shell, all still working. Only the sensor, a small cell soldered to the main board, had reached the end of its life. A replacement part cost under $10, though he wisely chose not to solder it into a life-safety device. He compares this with two other repairs that year: a microwave he revived with $11.89 in parts, and an electric toothbrush whose battery he could not replace and whose case he could not reseal. Three devices, three outcomes, each shaped by design. The piece notes that American households spend about $1,767 a year on new electronics, and that one estimate suggests repair could trim that by more than 21 percent. It also suggests that the problem is less about intent than about design choices, such as sealing a part with a known lifespan inside a unit that is certified as a whole. A snap-in sensor cartridge, like those used in commercial systems, could be one alternative. The article also begins to look at right-to-repair laws, which nine U.S. states have passed for consumer electronics.
-
-This story is worth reading because it turns a small household annoyance into a clear, practical lens on waste, cost and design. It is a reminder that whether something can be fixed is often decided long before it reaches our homes, and that thoughtful design could ease both our budgets and the growing mountain of electronic waste.</description>
-      <source url="https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581">The Conversation</source>
     </item>
   </channel>
 </rss>
