@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:05:23 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tell-tail signs: urban fox monitoring app aims to map their comings and goings</title>
+      <link>https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map</link>
+      <guid isPermaLink="false">https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map</guid>
+      <pubDate>Sat, 19 Dec 2026 06:03:15 GMT</pubDate>
+      <description>A new app called Fox O'Clock hopes to turn the foxes that wander through London's back gardens into a shared community project. Its creator, Hannah Usher, began wondering about the movements of one local fox, an animal affectionately known as Wonky Tail for its crooked tail, after hearing that it might be visiting more than one neighbour. The question stayed with her: how far do these animals roam, and could households compare notes to find out? The idea caught our attention for the way it pairs a very ordinary curiosity with modern tools.
+
+Usher moved to London from Brisbane in 2024 and was struck by how many foxes were out in the open. She is now developing an AI model that will let residents of Hackney log sightings and, in time, recognise individual foxes. To protect the animals, the exact locations of dens will not be made public. A pilot is planned for the new year. Usher surveyed more than 100 people and found most could already tell foxes apart, but she believes AI could keep people engaged and make observations more efficient. She is open about the trade-offs of bringing AI into wildlife work, hoping the result is a net positive. Fox watchers such as David, who has monitored foxes with a trail camera in Essex since 2019, suggest looking at tail and ear shapes, gait, colouring, injuries and even iris patterns. Trevor Williams of the Fox Project notes the app could also help rescuers locate an injured animal. Usher also hopes it will soften the old image of the sly, untrustworthy fox and help children learn to coexist with their wild neighbours.
+
+What makes this story worth a reader's time is the quiet promise at its heart. As David puts it, getting to know individual foxes and the social lives of their families can reveal a wonder that was "right there under your nose the whole time."</description>
+      <source url="https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map">The Guardian</source>
+    </item>
     <item>
       <title>Building the railway that linked WA to the nation</title>
       <link>https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606</link>
@@ -616,18 +628,6 @@ Raoni first met non-Indigenous Brazilians in the 1950s, through the Villas-Bôas
 
 This story is worth reading for its quiet clarity. Rather than relying on grand claims, it offers a simple measure of his life: he made it harder to treat forest destruction as anonymous, inevitable, or purely a local concern.</description>
       <source url="https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/">Mongabay</source>
-    </item>
-    <item>
-      <title>Recipes from generation to generation: the flavor of stories that return to the table at Christmas</title>
-      <link>https://g1.globo.com/pr/parana/especial-publicitario/italo-supermercados-guia-de-sabores-momentos/noticia/2026/12/14/receitas-de-geracao-em-geracao-o-sabor-das-historias-que-voltam-a-mesa-no-natal.ghtml</link>
-      <guid isPermaLink="false">https://g1.globo.com/pr/parana/especial-publicitario/italo-supermercados-guia-de-sabores-momentos/noticia/2026/12/14/receitas-de-geracao-em-geracao-o-sabor-das-historias-que-voltam-a-mesa-no-natal.ghtml</guid>
-      <pubDate>Mon, 14 Dec 2026 18:02:41 GMT</pubDate>
-      <description>This piece from G1 Globo looks at the Christmas dishes that Brazilian families bring back to the table each December, and at the memories folded into them. Rabanada, tender, peru, pernil and salpicão are the familiar names, yet the article suggests that no two households prepare them quite the same way. That gentle tension between shared tradition and personal variation is what makes the story such a warm one to read.
-
-The article describes how a humble recipe like rabanada, which turns day-old bread into a festive dessert with milk, eggs, sugar and cinnamon, often seems to carry a secret passed down by grandmothers. The same is true of the family tender, improved over the years by mothers, grandmothers and daughters, or of a pork loin dressed with sweet-and-sour sauces, pineapple, orange and herbs. Even small choices become part of a family's identity: turkey served with fios de ovos, a farofa with fruit or nuts, a roasted fish stuffed with herbs, or a walnut cake that has appeared every year for decades. Salpicão has its own friendly household debate, with or without raisins. Parts of the text also highlight products from a supermarket chain, including imported fruit preserves as an accompaniment, so readers should know that some of the piece has a commercial angle.
-
-What makes the article worth a few minutes is its quiet reminder that a holiday meal is really a kind of living family archive. The smell of roasting meat, the bustle in the kitchen and the argument over a single ingredient are how stories get handed on, and how new ones begin each year.</description>
-      <source url="https://g1.globo.com/pr/parana/especial-publicitario/italo-supermercados-guia-de-sabores-momentos/noticia/2026/12/14/receitas-de-geracao-em-geracao-o-sabor-das-historias-que-voltam-a-mesa-no-natal.ghtml">G1 Globo</source>
     </item>
   </channel>
 </rss>
