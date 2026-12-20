@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:02:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:03:04 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The technology that lets you see through walls (using just a wi-fi router)</title>
+      <link>https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sun, 20 Dec 2026 14:03:02 GMT</pubDate>
+      <description>Scientists are finding new ways to detect people through walls and around corners, and one of the most surprising tools is the humble wi-fi router. The story caught our attention because it begins with a very human need: after disasters such as the avalanche in Nepal in 2026, rescuers often believe survivors are trapped underground but have limited ways to locate them. Thermal cameras cannot pick up body heat through concrete or debris, and the X-ray glasses of action films do not exist.
+
+Researchers are turning to other signals instead. Wi-fi waves pass through walls and bounce off objects on the other side, and by measuring those reflections, algorithms can try to reconstruct what is there. In 2022, a team at Carnegie Mellon University combined data from standard routers with artificial intelligence to create 3D representations of moving human figures behind walls. Earlier, in 2018, MIT scientists used a neural network to analyze wi-fi signals and build a moving figure that mirrored a person's walking, stopping, and sitting. Their system could identify an individual correctly 83% of the time from a group of 100 people. Other work focuses on seeing around corners, using Lidar, a laser-and-detector system already used in robotics and self-driving cars. It sends out a pulse of light and measures what returns to the sensor. Beyond rescue, the researchers suggest uses such as helping police in hostage situations, preventing vehicle accidents, and supporting older adults who live independently by monitoring falls while protecting privacy better than cameras can.
+
+The technology is still young, but it is a good example of science finding fresh purpose in everyday equipment. It is worth a reader's time for the quiet idea at its center: the same signals that carry our streaming video might one day help find someone buried beneath rubble.</description>
+      <source url="https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
+    </item>
     <item>
       <title>Father donates bone marrow to son, and 3-year-old boy is able to spend Christmas with his family in inland São Paulo: 'A victory'</title>
       <link>https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/20/pai-doa-medula-ao-filho-e-menino-de-3-anos-consegue-passar-natal-com-a-familia-no-interior-de-sp-uma-vitoria.ghtml</link>
@@ -612,18 +624,6 @@ Wamaya's conviction comes from his own path. Raised in Mathare, another informal
 
 It is a quietly moving story about how one person's unlikely opportunity can grow into a place of belonging for many others, and it is well worth a reader's time.</description>
       <source url="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss">BBC World Service</source>
-    </item>
-    <item>
-      <title>Women build confidence and resilience as they turn their hands to woodworking</title>
-      <link>https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:41 GMT</pubDate>
-      <description>At the Caloundra Woodworking Club, tucked into an industrial shed in Moffat Beach on Queensland's Sunshine Coast, the air is thick with sawdust and the whine of machinery. This story caught our attention because of who is increasingly at the workbenches: women, who now make up about a third of the club's 170 members. Much of that growth is credited to a weekly women's session, where newcomers receive one-on-one guidance from more experienced members.
-
-For retired nurse Ruth Dawson, who had never touched a drill or saw when she joined about seven years ago, the club has become her "happy place", and the amount of shavings on her clothes is a fair measure of a good day. Narelle Campion spent years searching for a woodworking group before finding a welcoming open day. She has since built toolboxes, bowls, pens, clocks and coffee tables. Safety is taken seriously: new members are supervised on the machinery five times before working independently, because, as president Keith Esler notes, the machines can be unforgiving. Longtime member Keith Dunstan, who learned his craft from his handyman father, recalls when the few women involved stuck mainly to wood burning and carving. Today they tackle far larger projects. The learning, it seems, flows both ways. Ms Campion says the women have nudged some of the more traditional men toward bolder stain colours and quirky designs, including tables with legs pointing in every direction.
-
-It is worth a reader's time because it shows how a shared workshop can quietly build skills, confidence and resilience while also making room for generations and perspectives to learn from one another. The sawdust is just a bonus.</description>
-      <source url="https://www.abc.net.au/news/2026-12-16/women-woodworkers-thrive-at-queensland-club/107323324">ABC Australia</source>
     </item>
   </channel>
 </rss>
