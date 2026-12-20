@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:03:40 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cemetery volunteer named Graves discovers war veterans in unmarked plots</title>
+      <link>https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504</guid>
+      <pubDate>Sun, 20 Dec 2026 04:03:39 GMT</pubDate>
+      <description>In the Western Australian town of Margaret River, nineteen veterans of the First and Second World Wars have finally been recognised after resting for decades in unmarked graves. The discovery came from a local volunteer, Pauline Graves, whose surname made her feel she "couldn't not get involved" in caring for the town's cemetery. Her patient, years-long detective work is what caught our attention.
+
+Ms Graves began researching the cemetery in 2014, comparing church burial registers with the shire's official lists and noticing names that did not match. As she traced each person, a larger picture emerged: more than 300 veterans are buried in the cemetery, and she initially found 19 with no marker at all. Unmarked graves are not unusual in Australia, and the reasons range from older social conventions to simple poverty. The stories she uncovered were varied. One man, Walter Dennis Smith, was born in Northamptonshire in 1909, served in the Second World War, and later settled in Cowaramup with his wife, Margaret. Others were mentioned in dispatches for outstanding service, and a couple served with British allies in the Royal Navy and the Merchant Navy. The local RSL sub-branch and the Lions Club of Margaret River then took up the cause. The Lions donated $14,400, and fundraising and an anonymous donor covered the rest. The new plaques carry each veteran's name, dates of birth and death, and a note of service.
+
+What makes this story worth a few minutes is its quiet sense of care. As the Lions Club president noted, children a century from now may read these plaques and learn about the people who helped build their community. As Ms Graves put it, "If you don't have a headstone then you are truly forgotten", and one volunteer's persistence has gently changed that.</description>
+      <source url="https://www.abc.net.au/news/2026-12-20/unmarked-veteran-graves-margaret-river/107489504">ABC Australia</source>
+    </item>
     <item>
       <title>The 89-year-old knitter defying gender roles</title>
       <link>https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026</link>
@@ -612,18 +624,6 @@ Not every project centers on chimpanzees. One grant will train young people in r
 
 This story is worth a reader's time because it shows a legacy being carried out in practical, hopeful ways, from forest trails to village stages. It also reflects Goodall's lasting belief in young people, with the foundation's leaders openly acknowledging the responsibility of what comes next.</description>
       <source url="https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/">Mongabay</source>
-    </item>
-    <item>
-      <title>Why urban rivers are Appalachia’s most unlikely biodiversity hot spots</title>
-      <link>https://theconversation.com/why-urban-rivers-are-appalachias-most-unlikely-biodiversity-hot-spots-296938</link>
-      <guid isPermaLink="false">https://theconversation.com/why-urban-rivers-are-appalachias-most-unlikely-biodiversity-hot-spots-296938</guid>
-      <pubDate>Tue, 15 Dec 2026 14:03:30 GMT</pubDate>
-      <description>A pair of fisheries scientists studying freshwater ecosystems in Appalachia have found something that runs against a common instinct in conservation: some of West Virginia's richest hot spots for fish diversity are not in remote, protected wilderness, but in and around cities. The finding caught our attention because it invites a gentle rethinking of where nature is most at work.
-
-The researchers looked beyond a simple count of species. They combined maps of taxonomic diversity, meaning which species live in a stream, with maps of functional diversity, meaning the variety of ecological jobs those fish perform. Some recycle nutrients like nitrogen and phosphorus, some keep food webs in balance by eating smaller fish, and others graze on algae, insects, or decaying plants. Protected areas cover about 17% of West Virginia, yet they hold fewer than 5% of the state's hot spots for taxonomic diversity and fewer than 10% of its functional diversity hot spots. Most of the hot spots overlap with population centers. One explanation is that people have long settled near reliable water, fertile flood plains, and transport routes, and those same river valleys offer a mosaic of deep and shallow water, fast and slow currents, tributaries, and backwaters. Periodic flooding also delivers nutrients and food, allowing species with very different needs to share the same river.
-
-The authors are careful to note that high diversity does not mean these communities are thriving. Many of these rivers have been shaped by dams, pollution, altered flows, and habitat loss, and some native species have declined or vanished from parts of their historic ranges. This story is worth a reader's time because it quietly challenges the idea that only pristine places deserve protection, and it suggests that the rivers running through our own towns may be among the most ecologically valuable and most deserving of care.</description>
-      <source url="https://theconversation.com/why-urban-rivers-are-appalachias-most-unlikely-biodiversity-hot-spots-296938">The Conversation</source>
     </item>
   </channel>
 </rss>
