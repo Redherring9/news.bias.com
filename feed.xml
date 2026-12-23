@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:02:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:01:23 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>'Rute and Raquel': Owls of the region's smallest species are released after rehabilitation in Belém</title>
+      <link>https://g1.globo.com/pa/para/noticia/2026/12/23/rute-e-raquel-corujinhas-da-menor-especie-da-regiao-sao-soltas-apos-meses-de-reabilitacao-em-belem.ghtml</link>
+      <guid isPermaLink="false">https://g1.globo.com/pa/para/noticia/2026/12/23/rute-e-raquel-corujinhas-da-menor-especie-da-regiao-sao-soltas-apos-meses-de-reabilitacao-em-belem.ghtml</guid>
+      <pubDate>Wed, 23 Dec 2026 22:01:21 GMT</pubDate>
+      <description>Two tiny owls named Rute and Raquel have returned to the wild after months of rehabilitation at the Bosque Rodrigues Alves, a zoobotanical garden in Belém, Brazil. The pair were released on Tuesday the 22nd, with Raquel leaving the rehabilitation space first and Rute following close behind. Their story caught our attention as a gentle example of how a city park can become a safe place for wildlife in need.
+
+Both birds belong to the Amazonian pygmy owl, known locally as the caburé-da-amazônia, considered the smallest owl in the region at around 19 centimeters long. They were found after falling from their nest and were rescued by the state's Environmental Police Battalion, which contacted the Bosque. When the owls arrived in November, they were weak and listless, and needed immediate care. Veterinarians and park staff stabilized them, then guided a careful recovery, paying close attention to weight, behavior, and nutrition. Their diet included mice and meat supplemented with calcium. Before release, the team watched to see whether the owls could fly well, hunt, look for food, and recognize possible threats, the skills they would need to live independently. As small predators, these owls help keep insect and rodent populations in balance, which supports the wider ecosystem.
+
+The Bosque resumed receiving wild animals in April 2025, with support from the police battalion and the state environmental secretariat. According to park officials, it took in more than 100 wild animals last year and over 60 in the past month alone, making it an important rehabilitation point for urban fauna in the Belém metropolitan area. Two toucan chicks that fell from nests within the park are now being raised by the team, with a possible release to come. It is a quietly hopeful story about patient care, and about how a small owl's second chance reflects a larger community effort to look after the wildlife living alongside the city.</description>
+      <source url="https://g1.globo.com/pa/para/noticia/2026/12/23/rute-e-raquel-corujinhas-da-menor-especie-da-regiao-sao-soltas-apos-meses-de-reabilitacao-em-belem.ghtml">G1 Globo</source>
+    </item>
     <item>
       <title>Christmas at Erasto Gaertner Hospital: Welcome and Humanization in Treatment</title>
       <link>https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/23/natal-no-hospital-erasto-gaertner-acolhimento-e-humanizacao-no-tratamento.ghtml</link>
@@ -616,18 +628,6 @@ The whole of Wales was declared to be in drought in July, when Natural Resources
 
 Recovery is gradual rather than instant. NRW cautions that some groundwater levels are still lower than expected for the time of year, and that ongoing environmental and agricultural effects may linger. It also expects droughts to become more common and says Wales must prepare for water being less reliably available year-round. This story is worth a reader's time as a clear, practical look at how a landscape recovers and what preparing for a drier future might involve.</description>
       <source url="https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&amp;at_campaign=rss">BBC Future</source>
-    </item>
-    <item>
-      <title>What is the AI singularity, and how will we know when machines surpass humans?</title>
-      <link>https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 19 Dec 2026 18:02:26 GMT</pubDate>
-      <description>A BBC News Mundo explainer asks a question that once belonged to science fiction and is now a regular topic among AI company leaders: what is the "technological singularity," and how would we know if we had reached it? For now, most AI experts still consider humanity as a whole more intelligent than the technology it has built. The open question is for how long, and that is what drew our attention to the piece.
-
-The article traces the idea back further than many readers might expect. In 1958, the Polish mathematician Stanislaw Ulam described a coming "singularity" as technological progress sped up, and in 1993 writer and scientist Vernor Vinge predicted the end of the "human era" once we could build an intelligence greater than our own. The word itself comes from mathematics and astronomy, where it describes the point of infinite density at the center of a black hole. Futurist Ray Kurzweil used it as a metaphor: just as we cannot see past a black hole's event horizon, we cannot predict what the world will look like after such a threshold. The piece also walks through a simple example of how it might unfold. If an AI model takes on more of the work of building its own successor, each new version arrives faster than the last, so a two-year project might shrink to one year, then months, then weeks. Carried to its end, this becomes "recursive self-improvement," which mathematician Irving John Good called an "intelligence explosion" in 1965. The article notes that figures such as Demis Hassabis and Sam Altman believe we are close, while Anthropic's Jack Clark has said the process has already begun.
-
-The story is worth reading because it takes a heated, often confusing debate and gives it a clear history and plain language. It shows how a metaphor borrowed from physics has shaped the way people think about the future of technology, and it leaves readers with the right questions to ask.</description>
-      <source url="https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
     </item>
   </channel>
 </rss>
