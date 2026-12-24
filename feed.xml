@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:03:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:04:36 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ouro Negro 2027 Call Selects Afro Blocos, Afoxés and Cultural Groups for Bahia's Carnival and Popular Festivals</title>
+      <link>https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/24/edital-ouro-negro-2027.ghtml</link>
+      <guid isPermaLink="false">https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/24/edital-ouro-negro-2027.ghtml</guid>
+      <pubDate>Thu, 24 Dec 2026 18:04:34 GMT</pubDate>
+      <description>The Bahia state government has published the final results of the Edital Ouro Negro 2027, a public funding program that supports Afro-Brazilian blocos, afoxés, samba and reggae groups, and other cultural organizations taking part in Salvador's Carnival and in popular festivals across the state. The selection was made official in the state's Diário Oficial on Wednesday, the 23rd, and it offers a window into the many community-rooted traditions that give Bahian celebrations their character.
+
+Funding is divided into tiers, from Tier A at one million reais to Tier J at thirty thousand reais, so that large, long-established institutions and small neighborhood groups can both take part. At the top tier for Salvador's Carnival are Afoxé Filhos de Gandhy, Ilê Aiyê, and Bloco Afro Olodum, names closely tied to the city's cultural identity. Dozens of other groups appear in the lower tiers, including afoxés, which are linked to Afro-Brazilian religious traditions, as well as capoeira-themed blocos, samba schools, and reggae groups. The list also reaches beyond the capital's main Carnival, with projects chosen for the Carnival of the Interior and for three traditional washing ceremonies: the Lavagem de Itapuã, the Lavagem de Santo Amaro, and the Lavagem do Bonfim. Some groups, such as Ilê Aiyê and Bloco Afro Malê Debalê, are supported across more than one event.
+
+The story is worth a reader's time because it shows how much of a festival's richness comes from a wide network of community organizations, many of them small and local, rather than from a few headline acts. Seeing them named side by side, from long-standing institutions to neighborhood groups, gives a quietly impressive picture of the living cultural fabric behind Bahia's celebrations.</description>
+      <source url="https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/24/edital-ouro-negro-2027.ghtml">G1 Globo</source>
+    </item>
     <item>
       <title>Retiree surprises street cleaners with Christmas cake and bottled water in Piauí: 'They deserve much more than this'</title>
       <link>https://g1.globo.com/pi/piaui/noticia/2026/12/24/aposentada-presenteia-garis.ghtml</link>
@@ -616,18 +628,6 @@ The account begins with the pilot's miscalculation of the plane's position, whic
 
 The piece is worth reading for its thoughtful look at how cooperation, shared purpose and ordinary human resolve can shape survival. As its title suggests, the group understood that they had to endure together rather than as individuals, and that idea gives this well-known story fresh, humane depth.</description>
       <source url="https://www.bbc.com/portuguese/articles/c6q8ll3l52qlo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
-    </item>
-    <item>
-      <title>The technology that lets you see through walls (using just a wi-fi router)</title>
-      <link>https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 20 Dec 2026 14:03:02 GMT</pubDate>
-      <description>Scientists are finding new ways to detect people through walls and around corners, and one of the most surprising tools is the humble wi-fi router. The story caught our attention because it begins with a very human need: after disasters such as the avalanche in Nepal in 2026, rescuers often believe survivors are trapped underground but have limited ways to locate them. Thermal cameras cannot pick up body heat through concrete or debris, and the X-ray glasses of action films do not exist.
-
-Researchers are turning to other signals instead. Wi-fi waves pass through walls and bounce off objects on the other side, and by measuring those reflections, algorithms can try to reconstruct what is there. In 2022, a team at Carnegie Mellon University combined data from standard routers with artificial intelligence to create 3D representations of moving human figures behind walls. Earlier, in 2018, MIT scientists used a neural network to analyze wi-fi signals and build a moving figure that mirrored a person's walking, stopping, and sitting. Their system could identify an individual correctly 83% of the time from a group of 100 people. Other work focuses on seeing around corners, using Lidar, a laser-and-detector system already used in robotics and self-driving cars. It sends out a pulse of light and measures what returns to the sensor. Beyond rescue, the researchers suggest uses such as helping police in hostage situations, preventing vehicle accidents, and supporting older adults who live independently by monitoring falls while protecting privacy better than cameras can.
-
-The technology is still young, but it is a good example of science finding fresh purpose in everyday equipment. It is worth a reader's time for the quiet idea at its center: the same signals that carry our streaming video might one day help find someone buried beneath rubble.</description>
-      <source url="https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&amp;at_campaign=rss">BBC Brasil</source>
     </item>
   </channel>
 </rss>
