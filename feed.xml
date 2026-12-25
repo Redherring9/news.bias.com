@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:02:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:01:27 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes</link>
+      <guid isPermaLink="false">https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes</guid>
+      <pubDate>Fri, 25 Dec 2026 08:01:25 GMT</pubDate>
+      <description>In this personal essay, Nobel-winning biologist Paul Nurse looks back on 1986, which he calls his best year in research. It was the year his laboratory discovered that human cells control their division in the same way as yeast cells. The story caught our attention because it combines a landmark finding with a very human tale of patience, risk-taking, and a little luck.
+
+Nurse had spent more than a decade studying cell division in yeast, a simple organism that is far easier to work with than a human being. His lab had identified a yeast gene, now called CDK, that controls division. When colleague Melanie Lee joined and asked for a difficult challenge, the question became whether humans have an equivalent gene. With neither genome sequenced, conventional methods failed for over a year. So the team tried something different: they "sprinkled" a newly made library of human genes onto yeast cells that could not divide, hoping a human gene might rescue them. The odds seemed slim, since the gene would have needed to keep the same function for more than a billion years. Still, Lee went ahead, using a library generously shared by a scientist in California. To everyone's surprise, five colonies of dividing cells appeared. They were not contaminants, and two of them held an identical human gene. The next step was to sequence it and confirm it matched the yeast gene.
+
+The result suggested that the basic machinery of cell division is shared across life on Earth, from yeast to people. It is a quietly remarkable reminder that a bold, unlikely experiment can reveal how deeply connected all living things are, and that scientific progress often rests on curiosity, courage, and generosity between colleagues.</description>
+      <source url="https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes">The Guardian</source>
+    </item>
     <item>
       <title>Families of children with cancer in Japan face gaps in support, survey finds</title>
       <link>https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/</link>
@@ -614,18 +626,6 @@ The program is backed by a 50 billion baht (about $1.47 billion) budget. Eligibl
 
 The story is worth a reader's time because it offers a grounded look at how a promising clean-energy idea meets real-world details. It shows that good intentions, generous incentives, and abundant sunshine are only part of the picture, and that the path to an energy transition is often built from many small, practical steps.</description>
       <source url="https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/">Mongabay</source>
-    </item>
-    <item>
-      <title>In memoriam: 94 lives devoted to nature</title>
-      <link>https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/</link>
-      <guid isPermaLink="false">https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/</guid>
-      <pubDate>Mon, 21 Dec 2026 04:01:52 GMT</pubDate>
-      <description>Mongabay's annual remembrance gathers tributes to 94 people who devoted their lives to the natural world and who died in 2026. The list is broad. It includes widely known figures such as Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner, alongside lesser-known people such as Justin Claude Rakotoarisoa, Delma Olvera, Marcilene Liana Guajajara, and Filip Damen. The roll of ecologists, conservationists, environmental defenders, and nature journalists is a reminder of how many kinds of work go into caring for the planet.
-
-The individual stories are varied. Alexine Keuroghlian spent more than 25 years studying the white-lipped peccary, a wild pig that helps sustain tropical forests, and persuaded ranchers and rural communities in Brazil to help protect its herds. Bill Montevecchi showed how seabirds can act as indicators of ocean health, fisheries, and climate change. Alberto Villegas knew Chile's flowering desert as a herder before becoming a ranger who protected it. Bill Oddie used television to make birdwatching accessible to millions, then turned that audience toward advocacy. Musician Bob Weir of the Grateful Dead used his fame to support rainforest conservation. Some honorees, like Norlan Pagal and Delma Olvera, defended forests, rivers, and reefs at considerable personal risk, and many received little recognition in their lifetimes.
-
-Mongabay's founder, Rhett Ayers Butler, says the purpose is not to dwell on despair. It is to highlight what these people accomplished, introduce their work to new audiences, and help others find ways to carry it forward. In October, the tributes also gained a dedicated home, a site called Lives in Nature. Readers can suggest people who were overlooked. It is a quiet, human-scale way to see conservation: not as an abstract cause, but as the patient, often unheralded work of individuals whose efforts continue to shape the places and species they loved.</description>
-      <source url="https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/">Mongabay</source>
     </item>
   </channel>
 </rss>
