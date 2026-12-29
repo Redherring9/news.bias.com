@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:02:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:03:26 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meet the Amazon-grown coffee that took an Indigenous barista from Rondônia to Forbes Under 30</title>
+      <link>https://g1.globo.com/ro/rondonia/noticia/2026/12/29/cafe-indigena-forbes-under-30.ghtml</link>
+      <guid isPermaLink="false">https://g1.globo.com/ro/rondonia/noticia/2026/12/29/cafe-indigena-forbes-under-30.ghtml</guid>
+      <pubDate>Tue, 29 Dec 2026 14:03:24 GMT</pubDate>
+      <description>Celesty Suruí, a 25-year-old Indigenous barista from the state of Rondônia in Brazil, has been named to the Forbes Under 30 list for 2026 in the Agro category, which recognizes young people making their mark in agriculture. She is part of the family behind Café Sarikab, a brand of Amazonian Robusta coffee grown within the Paiter Suruí Indigenous territory. For Celesty, the recognition was a happy surprise and a sign that years of careful work can travel farther than once seemed possible.
+
+The brand's name comes from a native Amazonian fruit that resembles a ripe coffee cherry, often called the "miracle fruit." Celesty began working as a barista in 2022, and the following year Café Sarikab placed third in the Florada Premiada competition. More awards followed, including a state-level third place at ConCafé, fourth place in the 2024 Tribos Project contest, and first place in the 2026 edition, with a score of 91.11 points. The territory is home to roughly 40 villages and nearly 2,500 people, and about 130 families grow specialty coffee there alongside cacao, bananas and Brazil nuts. The coffee is cultivated in an agroforestry system, among native Amazonian trees. Since 2019, most of it has been sold through the Tribos Project with the Três Corações group, which brings together producers from seven Indigenous peoples. Celesty says the project introduced natural and fermented processing methods and showed that quality coffee can be grown without cutting down the forest.
+
+Looking ahead, Celesty hopes to carry Café Sarikab to new markets in Brazil and abroad, while shining a light on the Indigenous families who grow specialty coffee in the Amazon. It is a quietly encouraging story about livelihoods, craftsmanship and forest care growing side by side, and about a young woman who sees her recognition as a way to lift up her whole community.</description>
+      <source url="https://g1.globo.com/ro/rondonia/noticia/2026/12/29/cafe-indigena-forbes-under-30.ghtml">G1 Globo</source>
+    </item>
     <item>
       <title>The secret world of whales: how science is revealing the truth about these extraordinary creatures</title>
       <link>https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation</link>
@@ -606,18 +618,6 @@ Because manatees move between territories with different laws and levels of expe
 
 This story is worth a reader's time because it blends a gentle wonder, a gentle sea creature reappearing in old waters, with a thoughtful question about how neighboring communities can prepare to welcome and protect newcomers together.</description>
       <source url="https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/">Mongabay</source>
-    </item>
-    <item>
-      <title>The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes</link>
-      <guid isPermaLink="false">https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes</guid>
-      <pubDate>Fri, 25 Dec 2026 08:01:25 GMT</pubDate>
-      <description>In this personal essay, Nobel-winning biologist Paul Nurse looks back on 1986, which he calls his best year in research. It was the year his laboratory discovered that human cells control their division in the same way as yeast cells. The story caught our attention because it combines a landmark finding with a very human tale of patience, risk-taking, and a little luck.
-
-Nurse had spent more than a decade studying cell division in yeast, a simple organism that is far easier to work with than a human being. His lab had identified a yeast gene, now called CDK, that controls division. When colleague Melanie Lee joined and asked for a difficult challenge, the question became whether humans have an equivalent gene. With neither genome sequenced, conventional methods failed for over a year. So the team tried something different: they "sprinkled" a newly made library of human genes onto yeast cells that could not divide, hoping a human gene might rescue them. The odds seemed slim, since the gene would have needed to keep the same function for more than a billion years. Still, Lee went ahead, using a library generously shared by a scientist in California. To everyone's surprise, five colonies of dividing cells appeared. They were not contaminants, and two of them held an identical human gene. The next step was to sequence it and confirm it matched the yeast gene.
-
-The result suggested that the basic machinery of cell division is shared across life on Earth, from yeast to people. It is a quietly remarkable reminder that a bold, unlikely experiment can reveal how deeply connected all living things are, and that scientific progress often rests on curiosity, courage, and generosity between colleagues.</description>
-      <source url="https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes">The Guardian</source>
     </item>
   </channel>
 </rss>
