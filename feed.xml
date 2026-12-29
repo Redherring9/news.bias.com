@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:02:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:02:12 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees</title>
+      <link>https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/</link>
+      <guid isPermaLink="false">https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:02:10 GMT</pubDate>
+      <description>Researchers have developed a new way to count trees across entire countries, and they tested it in two very different landscapes: hilly, densely populated Rwanda and flatter, savanna-rich Tanzania. Both nations hope to plant more trees to restore deforested land and ease the effects of climate change, but knowing where to plant starts with knowing how many trees already stand. That practical, foundational question is what drew our attention.
+
+The study, published in the Journal of Remote Sensing, applied traditional machine learning to satellite images to identify individual tree crowns, which is trickier than it sounds because canopies blur and interweave. Earlier satellite-based inventories relied heavily on educated guesses drawn from national surveys, landscape patterns, and factors like rainfall. Coauthor Maurice Mugabowindekwe, of the University of Copenhagen, explains that this can introduce bias. An old forest may hold fewer trees than a young one beside it, since larger trees crowd out their neighbors, even when climate and soil are the same. The new approach looks directly at the landscape, hectare by hectare, where the combined effects of all those factors are already visible. The program was trained on high-resolution laser-based images and human-annotated examples, then asked to estimate tree counts in small patches of about 96 meters square, using imagery from three types of satellite sensors. The authors also note that this style of machine learning differs from generative AI, as it is trained for a specific task and penalized for wrong guesses. The team reports relatively low error, and the method works with low-cost or free imagery, making it more accessible to countries with fewer resources. Next, they hope to make the maps more dynamic and add ecosystem-level details before offering them to forestry agencies.
+
+This story is worth a reader's time because it shows a quiet, thoughtful use of technology: a tool designed with fairness and affordability in mind, helping nations see their own forests more clearly before deciding where new ones should grow.</description>
+      <source url="https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/">Mongabay</source>
+    </item>
     <item>
       <title>From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026</title>
       <link>https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/</link>
@@ -606,18 +618,6 @@ Led by Supun Lahiru Prakash of Guangxi University, the team used in-person quest
 
 The researchers suggest that standardized dietary logging could be built into existing ranger patrols, giving wildlife agencies and landscape planners a clearer basis for habitat management and for anticipating human-elephant conflict before a village loses a season's income. It is a quietly encouraging reminder that valuable scientific insight can come from people who spend their working lives close to the animals, and that listening to them may help people and elephants share the same landscape a little more peacefully.</description>
       <source url="https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/">Mongabay</source>
-    </item>
-    <item>
-      <title>Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains</title>
-      <link>https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/</link>
-      <guid isPermaLink="false">https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/</guid>
-      <pubDate>Thu, 24 Dec 2026 22:01:24 GMT</pubDate>
-      <description>Botanists have described a new species of orchid from the Udzungwa Mountains of Tanzania, and the story of how it came to light is as charming as the flower itself. Named Cynorkis ronchiniana, the plant has magenta blooms and a single broad leaf, and it grows only in the misty spray zones of waterfalls and rapids in two valleys. Only about 1,000 individuals are known, spread across a few isolated patches, which likely explains why it stayed hidden for so long.
-
-The discovery was made in February 2025 by botanist Andrea Bianchi and his colleague Aloyce Mwakisoma, a local expert on Udzungwa's plants. They came upon the largest known population at the base of a big waterfall, at peak flowering time, with the magenta blooms set against the amber of wild orange begonias. Bianchi recalled eating chapatis with his friend, both of them soaked by the spray, savoring the moment. Mwakisoma died months later in a traffic accident. The orchids grow in a narrow band between about 900 and 1,500 meters, in shady, rocky, steep places near water. Nearby, the same team had earlier found a new rainforest tree, with only about 100 mature individuals, some perhaps thousands of years old. The streams are also home to the southern torrent frog, whose tadpoles have suckers on their heads to cling to rocks in fast water.
-
-Udzungwa is the largest of the 12 isolated mountain blocks of the Eastern Arc, a chain known for plants and animals found nowhere else. Orchid specialist Tania D'haijère notes that such narrow ranges are common for orchids, and researchers believe more discoveries await if remaining habitat, sometimes only tiny pockets, can be protected. This is a story worth a few minutes: a quiet reminder that unknown species may still be waiting in the spray of a waterfall, and that a friendship and a shared lunch can be part of how science moves forward.</description>
-      <source url="https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/">Mongabay</source>
     </item>
   </channel>
 </rss>
