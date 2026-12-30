@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:03:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:02:05 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ancient rock art rediscovered with help of AI-equipped drones</title>
+      <link>https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940</guid>
+      <pubDate>Wed, 30 Dec 2026 00:02:03 GMT</pubDate>
+      <description>On the remote islands and shoreline of Western Australia's Murujuga, a quiet technological partnership is helping people see ancient art that has long been out of reach. Traditional owners and heritage researchers are using drones equipped with artificial intelligence to survey petroglyphs, some dating back 50,000 years, on rocky terrain that is hard to access on foot. The project caught our attention because it pairs very new tools with some of the oldest human artistic expression on Earth, in service of the people who have cared for it for generations.
+
+Up to 2 million engravings are thought to exist across the Burrup Peninsula and surrounding islands, yet decades of research have recorded only about 30,000. The drones, using software from Australian company Mantel, capture tens of thousands of images and flag rocks that may hold engravings so that rangers and staff can review them. In just five days, the Archipelago Mapping Project identified more than 2,500 previously undocumented engravings. When the team tested the system on an area already surveyed by hand, it proved about 80 per cent accurate, which reassured the elders involved. On World Heritage-listed Dolphin Island, hundreds of new motifs have since come to light, including some two metres across, in places researchers had walked many times. Next, the team plans to test how the time of day affects visibility, since the art can seem to appear and vanish with the changing light, before beginning the official survey.
+
+What makes this story worth reading is its human heart. For elders who have sung, danced and taught about these engravings for years, the drone images offer a first glimpse of designs they thought they might never see. Heritage adviser Vincent Adams hopes the approach could one day help archive songlines so they are never lost or forgotten.</description>
+      <source url="https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940">ABC Australia</source>
+    </item>
     <item>
       <title>Sharks make oil rigs home, complicating infrastructure removal plans</title>
       <link>https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066</link>
@@ -602,18 +614,6 @@ What makes the story especially appealing is how much of the work the forest did
 
 This story is worth your time because it shows how patient, ordinary effort can add up to something remarkable. Tapsell did not set out to save an endangered ecosystem. He simply kept showing up, and he gave nature the space to recover. It is a gentle reminder that a forest often needs less of a rescue than a little help.</description>
       <source url="https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742">ABC Australia</source>
-    </item>
-    <item>
-      <title>Why the El Niño phenomenon is called that (even in English) and what its link to Christmas is</title>
-      <link>https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 18:03:29 GMT</pubDate>
-      <description>The name of one of the world's most influential climate patterns turns out to have a gentle, human origin. El Niño, the periodic warming of surface waters in the equatorial Pacific, takes its name from fishermen in northern Peru. For generations, they noticed that toward the end of the year the sea sometimes grew warmer, making it harder to catch cold-water fish. Because the change tended to appear around Christmas, they called the current "El Niño", a reference to the birth of Jesus celebrated on December 25.
-
-The name stayed in oral tradition for a long time. In 1892, the Peruvian naval officer and scientist Camilo Carrillo presented it at a geographical congress in Lima, noting that sailors in the port of Paita already used it. From there the term spread through academic and journalistic circles around the world. Today it describes a natural climate phenomenon that returns every two to seven years, lasts roughly nine to twelve months, and reshapes rainfall and temperature patterns across much of the planet. The article notes that a current episode could become one of the strongest on record. Interestingly, the fishermen did not always see it as misfortune: the rains could make the desert bloom, and such years were sometimes called "years of abundance".
-
-The story reaches much further back than Christmas, too. Christianity arrived in the region only with Spanish colonization, yet sediments in an Andean lake hold about 12,000 years of flood records linked to the phenomenon. Archaeological sites of the Moche culture show a major event around the year 600 that left the Huaca de la Luna temple unusable, so a new one was built beside it. Quechua even has a related concept, pachakuti, pointing to great transformations. It is a quietly remarkable reminder that a familiar weather term carries centuries of local observation, faith, and deep history.</description>
-      <source url="https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&amp;at_campaign=rss">BBC Mundo</source>
     </item>
   </channel>
 </rss>
