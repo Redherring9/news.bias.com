@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:02:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:01:36 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>At a gritty Melbourne pub, Georgian folk music has found an unlikely home</title>
+      <link>https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052</guid>
+      <pubDate>Fri, 01 Jan 2027 20:01:34 GMT</pubDate>
+      <description>On Tuesday evenings, the front room of the Footscray Hotel in Melbourne's inner west fills with Georgian folk harmonies, sung by a choir in which almost nobody speaks the language. The Footscray Hotel Choir has met in the suburb since 2016, and its story caught our attention as a gentle example of music travelling far from where it began and settling somewhere unexpected.
+
+The choir started out singing pop favourites such as Madonna and Paul Kelly, first at a nearby punk venue and then at the pub it calls its spiritual home. When its director left, member Meg Petrie invited Lloyd O'Hanlon to step in. O'Hanlon is a horticulturist at the Royal Botanic Gardens by day, and he describes himself as a professional interpreter of Georgian folk music. He first heard the style through a Georgian couple who had moved to Melbourne in the 1990s. He was so taken with it that he travelled to Georgia and ended up living there for three years. An invitation from Italian friends he met in the folk scene later added Italian songs to the repertoire. Everything is learnt by ear, the way he learned it in Georgian villages: the middle voice first, then the top, then the low parts, with each line sung and echoed back. Members receive translations, and O'Hanlon is careful about pronunciation, wanting to preserve the integrity of both the language and the song. Some singers find Georgian a real challenge, while for others the unfamiliar words are part of the appeal.
+
+What makes this choir quietly remarkable is its ease. There are pints, weekly catch-ups and notes on pitch to improve for next time, and the shared experience matters more than fluency. As O'Hanlon puts it, folk music is the people's music, and in Footscray it seems to belong to whoever turns up to sing.</description>
+      <source url="https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052">ABC Australia</source>
+    </item>
     <item>
       <title>Why are so many marae red?</title>
       <link>https://www.rnz.co.nz/news/te-manu-korihi/3354255/why-are-so-many-marae-red</link>
@@ -608,18 +620,6 @@ The herbs have been under pressure from heavy harvesting, fueled by growing glob
 
 This story is worth a reader's time for the way it links ecological recovery with practical, hopeful change for mountain households. Guddi Devi's hope that the plants will benefit future generations gives the work a quietly lasting purpose.</description>
       <source url="https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/">Mongabay</source>
-    </item>
-    <item>
-      <title>Bug splats show large-scale insect decline in the UK</title>
-      <link>https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/</link>
-      <guid isPermaLink="false">https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/</guid>
-      <pubDate>Mon, 28 Dec 2026 12:03:33 GMT</pubDate>
-      <description>Every summer, thousands of drivers across the United Kingdom stop, look at their vehicle's number plate, and count the insects that did not survive the journey. This is the heart of Bugs Matter, a citizen science survey led by the charities Buglife and Kent Wildlife Trust. Now in its sixth year, it has caught our attention for turning a humble, everyday observation into usable scientific data.
-
-The idea grew from what is sometimes called the "windscreen phenomenon": the sense that cars collect far fewer squashed insects than they once did. Number plates, it turns out, make better counting surfaces than windscreens because they share a standard shape, size, angle and position, giving every participant the same sampling area. This year, drivers made 25,000 trips covering more than 1.5 million miles between April and September, and for the first time participants in Ireland and France joined in, creating baselines for those countries. The results point to flying insect numbers falling by about 18% each year across the six-year period. Between 2025 and 2026, declines were estimated at 19.6% in England, 19.3% in Wales, 17.6% in Scotland and 12.1% in Northern Ireland. Buglife's Andrew Whitehouse points to habitat loss, pollution, climate change, invasive species and light pollution as pressures that act alone and together. An extreme-weather year of high temperatures and prolonged drought may have added strain. Suggested responses include reconnecting wild spaces, protecting the best remaining habitats, reducing pesticide use, restoring waterways and dimming artificial light.
-
-The story is worth a reader's time because it shows how ordinary people, armed with a car and a little curiosity, can help fill a genuine gap in knowledge: few projects measure insect abundance across such large areas year after year. It is a gentle reminder that careful attention to small things can reveal something important about the health of the wider natural world.</description>
-      <source url="https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/">Mongabay</source>
     </item>
   </channel>
 </rss>
