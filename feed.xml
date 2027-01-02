@@ -5,8 +5,20 @@
     <link>https://news.bias.com/</link>
     <description>Balanced Information, Actual Stories. Biased toward calm.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:02:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:01:17 GMT</lastBuildDate>
     <atom:link href="https://news.bias.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Is it really best for isolated Indigenous tribes that we have no contact with them?</title>
+      <link>https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sat, 02 Jan 2027 14:01:16 GMT</pubDate>
+      <description>In the northeastern Brazilian state of Maranhão, a group of about 20 Awá people, who have long chosen to live in isolation, stepped out of the forest in November and asked for food. Videos of the moment, showing men, women and children with bows, arrows and seed necklaces, travelled widely. Officials say it was the first time in decades that this particular group had emerged. The encounter caught our attention because it raises a difficult and very human question: when is leaving people alone truly the kindest thing to do?
+
+Brazil has followed a policy of avoiding contact with isolated Indigenous peoples for nearly four decades, a approach born after centuries of state-promoted contact that brought disease and death. Government agents have set up a tarpaulin shelter and provided food, while acting with great caution. The Awa te, or "true human beings," are hunter-gatherers who leave few traces in the forest and carry a torch whose fire must never go out. They are one of 29 officially recognised isolated peoples in Brazil, with dozens more possible groups still to be confirmed. A volunteer patrol member from the neighbouring Guajajara people, who share the 413,000-hectare Arariboia Indigenous Land, says extreme heat and drought have dried up lakes and scattered game. Illegal logging, poaching and climate change are pressing on the forest, and he fears a clash between the Awá and armed poachers hunting deer and tapir.
+
+The story is worth reading because it holds two real concerns side by side: the protection that distance has offered, and the growing pressure on the forest that sustains these communities. It offers a thoughtful look at how a long-standing policy meets a changing world.</description>
+      <source url="https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&amp;at_campaign=rss">BBC Mundo</source>
+    </item>
     <item>
       <title>Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture</title>
       <link>https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters</link>
@@ -608,18 +620,6 @@ The celebrations span the globe, with Beethoven cycles planned from Tokyo to Mad
 
 This story is worth a reader's time because it treats an anniversary as a beginning rather than an ending. Beethovenfest director Steven Walter suggests that this spirit of departure is the best gift the composer left behind, and the year ahead may show how a 200-year-old voice can still sound new.</description>
       <source url="https://www.dw.com/de/200-jahre-beethoven-ein-todestag-der-zum-aufbruch-wird/a-80242404?maca=de-rss-de-all-1119-xml-mrss">Deutsche Welle</source>
-    </item>
-    <item>
-      <title>Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees</title>
-      <link>https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/</link>
-      <guid isPermaLink="false">https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:02:10 GMT</pubDate>
-      <description>Researchers have developed a new way to count trees across entire countries, and they tested it in two very different landscapes: hilly, densely populated Rwanda and flatter, savanna-rich Tanzania. Both nations hope to plant more trees to restore deforested land and ease the effects of climate change, but knowing where to plant starts with knowing how many trees already stand. That practical, foundational question is what drew our attention.
-
-The study, published in the Journal of Remote Sensing, applied traditional machine learning to satellite images to identify individual tree crowns, which is trickier than it sounds because canopies blur and interweave. Earlier satellite-based inventories relied heavily on educated guesses drawn from national surveys, landscape patterns, and factors like rainfall. Coauthor Maurice Mugabowindekwe, of the University of Copenhagen, explains that this can introduce bias. An old forest may hold fewer trees than a young one beside it, since larger trees crowd out their neighbors, even when climate and soil are the same. The new approach looks directly at the landscape, hectare by hectare, where the combined effects of all those factors are already visible. The program was trained on high-resolution laser-based images and human-annotated examples, then asked to estimate tree counts in small patches of about 96 meters square, using imagery from three types of satellite sensors. The authors also note that this style of machine learning differs from generative AI, as it is trained for a specific task and penalized for wrong guesses. The team reports relatively low error, and the method works with low-cost or free imagery, making it more accessible to countries with fewer resources. Next, they hope to make the maps more dynamic and add ecosystem-level details before offering them to forestry agencies.
-
-This story is worth a reader's time because it shows a quiet, thoughtful use of technology: a tool designed with fairness and affordability in mind, helping nations see their own forests more clearly before deciding where new ones should grow.</description>
-      <source url="https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/">Mongabay</source>
     </item>
   </channel>
 </rss>
